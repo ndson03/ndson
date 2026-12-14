@@ -37,7 +37,9 @@ export default function RootLayout({
           </I18nProvider>
           <Toaster
             position="top-center"
+            containerStyle={{ zIndex: 100 }}
             toastOptions={{
+              duration: 6000,
               className: "dark:bg-card dark:text-foreground",
               style: {
                 background: "var(--background)",
