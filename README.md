@@ -16,6 +16,20 @@ bun dev
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
+## Keep Going
+
+Open `/keep-going` for the Fullstack study roadmap. Apply its additive PostgreSQL
+schema once to the database configured by `DATABASE_URL`, then generate the client.
+
+```bash
+npx prisma db execute --schema prisma/schema.prisma --file prisma/study-plan.sql
+npx prisma generate
+```
+
+Plans and dated check-ins are saved to PostgreSQL. Check-ins can be edited on
+their own date and viewed from the calendar. The browser keeps a random access
+token locally. Clearing site data or switching browsers starts a separate plan.
+
 You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.

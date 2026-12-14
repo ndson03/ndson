@@ -19,3 +19,10 @@ model TravelSchedule {
 
   @@index([departureDate])
 }
+
+model StudyPlan {
+  id        String   @id
+  version   Int      @default(1)
+  data      Json
+  updatedAt DateTime @updatedAt
+}
