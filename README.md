@@ -26,8 +26,8 @@ npx prisma db execute --schema prisma/schema.prisma --file prisma/study-plan.sql
 npx prisma generate
 ```
 
-Enter an existing study code, or choose a new code and start with the Fullstack
-template or a blank plan. Codes are 3–64 printable ASCII characters without
+Enter an existing study code, or choose a new code to start with a blank plan.
+Codes are 3–64 printable ASCII characters without
 spaces and are case-insensitive. Anyone with a code can open and edit that plan.
 
 Plans and saved check-ins live in PostgreSQL. The browser remembers only the
